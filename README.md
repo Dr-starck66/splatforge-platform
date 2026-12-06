@@ -1,3 +1,27 @@
+# SplatForge — 3D Gaussian Splatting on GPU or experimental CPU
+
+SplatForge is a 3D reconstruction platform combining COLMAP camera poses, Gaussian splatting, a FastAPI backend and Docker deployment. It includes an experimental PyTorch CPU training path for environments without an NVIDIA GPU.
+
+## Why this project?
+
+- Explore 3D Gaussian Splatting without requiring CUDA for the experimental CPU path.
+- Export `3dgs/scene.splat` for the existing viewer.
+- Use the existing GPU deployment path when suitable hardware is available.
+
+## Documented experimental evidence
+
+The existing project documentation reports a local synthetic test with five views, twelve 3D points and eighty optimization steps: MSE decreased from 0.0073640458 to 0.0000105124, and four Python unit tests passed. This is not a real-world reconstruction benchmark or a comparison against native CUDA implementations. End-to-end COLMAP, real photographs, API and container deployment require separate validation.
+
+See the French technical guide below for the exact artifact hash, commands, limitations and deployment instructions. Feedback, independent reproductions and constructive issues are welcome.
+
+## Quick links
+
+- [Colab notebook](https://colab.research.google.com/github/Dr-starck66/splatforge-platform/blob/main/SplatForge_Colab.ipynb) (runtime availability is not guaranteed)
+- CPU deployment: `docker compose -f docker-compose.cpu.yml up -d --build` (see requirements below)
+- GPU deployment: see the original guide below.
+
+---
+
 # SPLAT·FORGE Platform — Guide de Déploiement GPU
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dr-starck66/splatforge-platform/blob/main/SplatForge_Colab.ipynb)
