@@ -107,3 +107,7 @@ Le chemin CPU 3DGS expérimental est maintenant intégré (`tools/train_colmap_c
 - **Voir les logs** : `docker compose logs -f api`
 - **Arrêter l'application** : `docker compose down`
 - **Vérifier l'état du GPU** : `docker exec -it splatforge-api nvidia-smi`
+
+---
+
+**ASTRA Ω public research portfolio:** [Explore related public projects and reproducibility resources](https://github.com/Dr-starck66/library/blob/main/ASTRA-PROFILE-README.md).
