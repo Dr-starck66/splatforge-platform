@@ -111,3 +111,6 @@ Le chemin CPU 3DGS expérimental est maintenant intégré (`tools/train_colmap_c
 ---
 
 **ASTRA Ω public research portfolio:** [Explore related public projects and reproducibility resources](https://github.com/Dr-starck66/library/blob/main/ASTRA-PROFILE-README.md).
+
+
+**Independent reproduction:** [CPU reproduction checklist](docs/CPU-REPRODUCTION.md).
